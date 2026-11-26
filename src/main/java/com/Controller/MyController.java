@@ -153,6 +153,10 @@ public class MyController {
 	
 	
 	
-	
+	@RequestMapping("/coming")
+	public String coming() {
+	    // when user opens /coming URL, home page will open
+	    return "home";
+	}
 	
 }
